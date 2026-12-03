@@ -22,8 +22,11 @@ const INITIAL_ANSWERS: QuizAnswers = {
   instagram: '',
 };
 
-const GOOGLE_APPS_SCRIPT_URL =
+const DEFAULT_APPS_SCRIPT_URL =
   'https://script.google.com/macros/s/AKfycbw4IYf8DiQCETo2adxGOe11YqSTjDEAaA7jt_mUi-LkT9kZVH_6GUMw-LegzXFMGniR/exec';
+
+const GOOGLE_APPS_SCRIPT_URL =
+  import.meta.env.VITE_APPS_SCRIPT_URL || DEFAULT_APPS_SCRIPT_URL;
 
 function getOptionLabel(
   stepNumber: 1 | 2 | 3,
